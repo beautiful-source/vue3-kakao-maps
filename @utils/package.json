@@ -1,0 +1,6 @@
+{
+  "//": "node10(moduleResolution: node) 해석기는 exports 맵을 읽지 않아 서브패스를 디렉터리로 찾는다. 그 경로를 실제로 만들어 주는 호환 스텁이다.",
+  "main": "../dist/utils.cjs",
+  "module": "../dist/utils.js",
+  "types": "../dist/utils.d.ts"
+}
